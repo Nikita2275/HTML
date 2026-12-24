@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="style.xsl" type="text/xsl"?>
+<students>
+    <student>
+        <IDNumber>56789</IDNumber>
+        <fullName>Иванов Иван Иванович</fullName>
+        <course>1</course>
+        <group>ИС-11</group>
+    </student>
+    <student>
+        <IDNumber>65466</IDNumber>
+        <fullName>Иванов Иван Иванович</fullName>
+        <course>2</course>
+        <group>ИС-21</group>
+    </student>
+    <student>
+        <IDNumber>45646</IDNumber>
+        <fullName>Иванов Иван Иванович</fullName>
+        <course>3</course>
+        <group>ИС-31</group>
+    </student>
+    <student>
+        <IDNumber>34577</IDNumber>
+        <fullName>Иванов Иван Иванович</fullName>
+        <course>4</course>
+        <group>ИС-41</group>
+    </student>
+    <student>
+        <IDNumber>23554</IDNumber>
+        <fullName>Иванов Иван Иванович</fullName>
+        <course>5</course>
+        <group>ИС-51</group>
+    </student>
+</students>
